@@ -1,0 +1,1 @@
+{"description":"A tiny cream kitten in a teacup, painted by a zero-dependency Node program with its own software rasterizer and hand-written PNG encoder.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"teacup-kitten","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
